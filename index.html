@@ -78,12 +78,13 @@ footer{margin:80px 0 0;border-top:1px solid var(--line);padding:28px 0 44px;colo
 .flow{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin-bottom:12px;font:600 13px "Helvetica Neue",Arial,sans-serif}.flow span{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:6px 10px}.flow i{color:var(--hot);font-style:normal}
 .lgd{display:flex;gap:14px;font:12.5px "Helvetica Neue",Arial,sans-serif;color:var(--mute);margin-top:6px}.lgd s{display:inline-block;width:18px;height:3px;margin-right:6px;vertical-align:middle;text-decoration:none}
 .abt{display:grid;grid-template-columns:1.3fr 1fr;gap:28px}.abt p{margin:0 0 12px;color:var(--mute)}
+.lvw .hb{grid-template-columns:104px 1fr 96px}.lvw .hb span{font-weight:700}.pref{background:var(--ink);color:var(--bg);border-radius:14px;padding:22px;margin-top:16px}.pref .k{color:var(--bg);opacity:.75}.pref .flow span{background:transparent;color:var(--bg);border-color:var(--bg)}.pref .flow i{color:var(--bg)}.pref p{margin:10px 0 0;font-size:15px;opacity:.85}
 @media(max-width:800px){.stats{grid-template-columns:1fr 1fr}.portrait{order:-1;margin-bottom:14px}.two,.abt{grid-template-columns:1fr}.hero .wrap,.dash,.wi,.cs{grid-template-columns:1fr}.hero .wrap{padding-top:44px}.pp{grid-template-columns:repeat(3,1fr)}.job{grid-template-columns:1fr;gap:6px}nav a:not(:last-child){display:none}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}.rv{opacity:1;transform:none}}
 </style>
 </head>
 <body>
-<header class="top"><div class="wrap"><a class="logo" href="#top">Kerima Mussa</a><nav><a href="#dash">Dashboard</a><a href="#lab">Try it</a><a href="#cases">Cases</a><a href="#proj">Projects</a><a href="#exp">Experience</a><a href="#contact">Contact</a></nav></div></header>
+<header class="top"><div class="wrap"><a class="logo" href="#top">Kerima Mussa</a><nav><a href="#dash">Dashboard</a><a href="#lab">Try it</a><a href="#skills">Skills</a><a href="#cases">Cases</a><a href="#proj">Projects</a><a href="#exp">Experience</a><a href="#lead">Leadership</a><a href="#contact">Contact</a></nav></div></header>
 
 <div class="hero" id="top"><div class="wrap">
 <div>
@@ -127,14 +128,26 @@ footer{margin:80px 0 0;border-top:1px solid var(--line);padding:28px 0 44px;colo
 <p class="lead">Every case follows the same path.</p>
 <div class="pp rv" id="pipe"></div><div id="cs"></div><p class="note">Charts use illustrative sample data unless a real result is stated.</p></section>
 
+<section id="skills"><h2>Skills &amp; languages</h2>
+<p class="lead">What I code in, how comfortable I am with each language, and the tools I use around it.</p>
+<div class="card rv"><h3 style="font-size:20px;margin-bottom:12px">Programming languages</h3><div class="lvw" id="lang"></div><p class="note">Proficiency is self-rated: Advanced means I build and ship with it daily, Proficient means comfortable on real projects, Working means I use it for specific tasks.</p></div>
+<div class="grid rv" id="skg" style="margin-top:16px"></div>
+<div class="pref rv"><div class="k">My preferred stack</div><div class="flow"><span>Python</span><i>+</i><span>FastAPI</span><i>+</i><span>React</span><i>+</i><span>PostgreSQL</span><i>+</i><span>GitHub Actions</span></div><p>My default for new projects: Python for the data and logic, FastAPI for the API, React for the dashboard, PostgreSQL for storage, and automated testing and deployment from day one.</p></div>
+</section>
+
 <section id="proj"><h2>Project deep dives</h2>
 <p class="lead">Seven projects, each with the problem, the steps I took, what I learned and a view of the data. Visuals use illustrative sample data unless a real result is stated.</p><div id="pj"></div></section>
 
 <section id="about"><h2>About me</h2><div class="abt rv"><div><p>I started coding to build things that matter, and analytics is where that turned practical: a clean dataset and a clear chart can change what a team decides on Monday morning.</p><p>I graduated from the <strong>University of Wisconsin-Superior</strong> in May 2026 with a B.S. in Computer Science and a minor in Business Analytics and Mathematics. I pair the engineering side (Python, SQL, REST APIs, automation) with the business side (KPIs, budgets, stakeholder reporting).</p><p>I also lead. I was President of the Math &amp; Computer Science Club and a tutor cohort leader supporting 65+ students, and I explain numbers to non-technical people for a living.</p></div><div class="card"><div class="k">Currently exploring</div><p style="margin:0">Forecasting and predictive modeling, cloud data tools on Azure, cybersecurity fundamentals and AI-assisted analytics workflows.</p></div></div></section>
 
-<section id="exp"><h2>Analytics experience</h2><div id="jobs"></div>
+<section id="exp"><h2>Experience</h2><div id="jobs"></div>
 <h3 style="margin:40px 0 14px;font-size:22px">Toolkit</h3>
 <div class="card rv"><div class="tags" style="margin:0" id="tools"></div></div></section>
+
+<section id="lead"><h2>Leadership &amp; school work</h2>
+<p class="lead">Since 2022 I have held leadership, mentoring and administrative roles at UW-Superior. They taught me to run budgets, organize people and explain things clearly.</p>
+<div class="met rv" style="margin-bottom:10px"><div><strong>65+</strong>students led as cohort leader</div><div><strong>7</strong>campus roles</div><div><strong>3+ yrs</strong>of campus work</div><div><strong>1st</strong>department hackathon organized</div></div>
+<div id="lead-j"></div></section>
 
 <section id="more"><h2>Recognition</h2><div id="awards"></div>
 <div class="grid" style="margin-top:22px" id="certs"></div></section>
@@ -189,16 +202,31 @@ var CS=[
 ['Capstone project','Catching billing errors','Tuition charges were checked against expected billing by hand and mistakes were easy to miss.','I scraped tuition records with Selenium, served them through a REST API and flagged batches that drifted from expected billing.','Only a few records needed human review and the checks ran automatically.','Python · Selenium · REST API',hb([['Scraped',1000,'1,000','',1000],['Validated',940,'940','',1000],['Compared',920,'920','',1000],['Flagged',18,'18','o',1000]])+'<p class="note">Records left at each step. Sample data.</p>']];
 $('cs').innerHTML=CS.map(function(s){return '<div class="card cs rv"><div><div class="k">'+s[0]+'</div><h3>'+s[1]+'</h3><p><b>Situation.</b> '+s[2]+'</p><p><b>What I did.</b> '+s[3]+'</p><p><b>Result.</b> '+s[4]+'</p>'+tg(s[5].split(' · '))+'</div><div>'+s[6]+'</div></div>'}).join('');
 /* experience */
-var J=[['Sheraton Hotels &amp; Resorts','Sep 2025 - Mar 2026','Software Systems Intern','Built a Python and SQL pipeline for data collection and reporting, cutting manual reporting time by 40%. Built occupancy and guest satisfaction dashboards.',['Python','SQL','Dashboards']],
+var J=[['Perfect Solutions Group','Sep 2026 - Present','Software Engineer (Full-time)','Build full stack web applications using React, Node.js and Flask. Develop REST and GraphQL APIs and work with SQL and NoSQL databases. Implement secure authentication with JWT and OAuth, write tests and support CI/CD pipelines for cloud deployment. Focused on reliable, secure and user friendly applications, working with developers and product teams.',['React','Node.js','Flask','REST / GraphQL','SQL / NoSQL','JWT / OAuth','CI/CD']],
+['Sheraton Hotels &amp; Resorts','Sep 2025 - Mar 2026','Software Systems Intern','Built a Python and SQL pipeline for data collection and reporting, cutting manual reporting time by 40%. Built occupancy and guest satisfaction dashboards.',['Python','SQL','Dashboards']],
 ['Boreal Waters Community Foundation','May 2025 - Oct 2025','Research Assistant','Cleaned and integrated large datasets to study federal funding and policy changes in Northeast Minnesota, then presented to policymakers.',['Data cleaning','Visualization']],
 ['GAO Tek Inc.','Jun 2025 - Aug 2025','AI &amp; Web Developer Intern','Developed CUDA and Triton kernels that raised LLM inference speed by 17% and built tools to analyze kernel performance.',['CUDA','Triton','PyTorch']],
 ['CUTCO Cutlery','Aug 2024 - Dec 2024','Technology Sales Development Intern','Grew revenue with data-informed outreach and client relationship management, consistently exceeding sales targets.',['Client relations','Sales data']],
-['UW-Superior','Nov 2022 - May 2026','Student leadership roles','President of the Math &amp; Computer Science Club, tutor cohort leader for 65+ students, and administrative roles managing budgets and resources.',['Leadership','Budgeting','Mentorship']]];
+['Sheraton Hotels &amp; Resorts','Apr 2024 - Jan 2025','IT Help Desk','Troubleshot hotel systems and supported staff, resolving issues quickly to keep operations running.',['Technical support','Troubleshooting']],
+['GAO Tek Inc.','May 2024 - Sep 2024','Software Development Intern','Built and maintained applications with Python, REST APIs and web technologies. Set up CI/CD workflows on AWS to automate testing and deployment.',['Python','REST APIs','AWS','CI/CD']]];
 $('jobs').innerHTML=J.map(function(j){return '<div class="job rv"><div><div class="co">'+j[0]+'</div><div class="dt">'+j[1]+'</div></div><div><h3>'+j[2]+'</h3><p>'+j[3]+'</p>'+tg(j[4])+'</div></div>'}).join('');
 $('tools').innerHTML=['SQL','Python and pandas','Data cleaning','Data integration','KPI reporting','Dashboards','Report automation','Trend analysis','Predictive modeling','Excel','Stakeholder presentations'].map(function(x){return '<span>'+x+'</span>'}).join('');
 var A=[['2×','Dean’s List','UW-Superior'],['2024-25','Junior Achievement Recognition','School of Business and Economics, for excellence in Business Analytics'],['2025-26','Khalte &amp; Rhodes Scholar','UW-Superior, for academic merit and leadership'],['Research','Letter of Recognition for Undergraduate Research','Boreal Waters Community Foundation']];
 $('awards').innerHTML=A.map(function(a){return '<div class="row"><b>'+a[0]+'</b><div><strong>'+a[1]+'</strong><small>'+a[2]+'</small></div></div>'}).join('');
 $('certs').innerHTML=[['Microsoft Azure Essentials','LinkedIn Learning'],['Career Essentials in Cybersecurity','Microsoft and LinkedIn'],['GitHub Copilot for Developers','LinkedIn Learning']].map(function(c){return '<div class="card"><div class="k">Certificate</div><strong>'+c[0]+'</strong><p class="note" style="margin:4px 0 0">'+c[1]+'</p></div>'}).join('');
+/* leadership */
+var L=[['UW-Superior','Sep 2025 - May 2026','President, Math &amp; Computer Science Club','Led workshops, hackathons and guest speaker sessions, organized the department’s first hackathon, and managed club activities and budgeting.',['Leadership','Hackathons','Budgeting']],
+['Educational Success Center','Sep 2025 - May 2026','Student Ambassador Lead &amp; Tutor Cohort Leader','Led student ambassadors and 65+ tutored students, trained peer tutors, and supported outreach, mentoring and recruitment.',['Mentorship','Training','Report automation']],
+['UW-Superior Housing','Sep 2024 - May 2026','Resident Assistant','Supported residents, enforced community guidelines and planned engagement events.',['Communication','Community building']],
+['UW-Superior','Jan 2023 - May 2026','Outreach','Coordinated events, managed resources and delivered customer service across teams.',['Public speaking','Event planning']],
+['Educational Success Center','Sep 2023 - Aug 2025','Student Administrative Assistant','Provided administrative and student support, including event coordination and daily office operations.',['Operations','Coordination']],
+['UW-Superior','Feb 2023 - Sep 2023','Student Involvement Assistant','Coordinated campus-wide events and streamlined registration, reducing wait times and raising turnout.',['Event operations','Process improvement']],
+['UW-Superior','Nov 2022 - Jan 2023','Administrative Assistant','Worked with campus and district officials to secure funding for the Math and CS departments and sourced resources at the best prices.',['Budget management','Negotiation']]];
+$('lead-j').innerHTML=L.map(function(j){return '<div class="job rv"><div><div class="co">'+j[0]+'</div><div class="dt">'+j[1]+'</div></div><div><h3>'+j[2]+'</h3><p>'+j[3]+'</p>'+tg(j[4])+'</div></div>'}).join('');
+/* skills */
+$('lang').innerHTML=hb([['Python',95,'Advanced','',100],['SQL',85,'Advanced','',100],['JavaScript',80,'Proficient','',100],['HTML',80,'Proficient','',100],['Java',75,'Proficient','',100],['C++',60,'Working','o',100],['C#',55,'Working','o',100],['Dart (Flutter)',55,'Working','o',100],['CUDA / Triton',55,'Working','o',100]]);
+var SK={'Web and APIs':['React','Node.js','FastAPI','Flask','REST APIs','GraphQL','Chart.js'],'Data and ML':['pandas','NumPy','scikit-learn','PyTorch','Qiskit','LangChain','Power BI'],'Databases':['PostgreSQL','SQLite','Redis','Supabase','Firebase','SQLAlchemy'],'Cloud and DevOps':['AWS','Azure','GCP','Docker','GitHub Actions','CI/CD','Git'],'Testing and automation':['pytest','JUnit','Selenium','Report automation'],'Mobile and AI tools':['Flutter','Claude Code','GitHub Copilot','Prompt engineering'],'Analytics':['KPI reporting','Data cleaning','Data integration','Dashboards','Trend analysis','Excel'],'People skills':['Leadership','Mentoring','Public speaking','Stakeholder presentations','Budgeting','Team leadership','Tutor training'],'Security and auth':['JWT','OAuth','Cybersecurity fundamentals','Network+ prep','Threat landscape'],'Methods':['Agile / Scrum','Unit testing','Integration testing','CI/CD pipelines','Documentation'],'GPU and performance':['CUDA','Triton','LLVM MLIR','PyTorch','Kernel profiling','Benchmarking'],'Research and reporting':['Data cleaning','Data integration','Visualization','Policy research','Presenting findings'],'Operations and support':['IT help desk','Troubleshooting','Technical support','Process improvement','Event operations','Administrative support'],'Sales and clients':['Sales development','Client relations','Data-informed outreach','Communication']};
+$('skg').innerHTML=Object.keys(SK).map(function(k){return '<div class="card"><div class="k">'+k+'</div>'+tg(SK[k])+'</div>'}).join('');
 /* project deep dives */
 function svg(h,l){return '<svg class="ch" viewBox="0 0 360 170" role="img" aria-label="'+l+'">'+h+'</svg>'}
 function ln(ss,mn,mx){var h='';[0,.5,1].forEach(function(g){var y=150-g*130;h+='<line x1="30" x2="350" y1="'+y+'" y2="'+y+'" stroke="var(--line)"/><text x="26" y="'+(y+4)+'" text-anchor="end">'+Math.round(mn+g*(mx-mn))+'</text>'});ss.forEach(function(s){h+='<polyline fill="none" stroke-width="2.5" '+(s.d?'stroke-dasharray="6 5" ':'')+'style="stroke:var('+s.c+')" points="'+s.v.map(function(y,i){return (36+i*(310/(s.v.length-1)))+','+(150-(y-mn)/(mx-mn)*130)}).join(' ')+'"/>'});return svg(h,'Line chart, sample data')}
