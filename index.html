@@ -1,250 +1,335 @@
-<div align="center">
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Kerima Mussa · Portfolio</title>
+<style>
+:root{--bg:#fff;--card:#fff;--ink:#000;--mute:#444;--line:#cfcfcf;--acc:#000;--hot:#6b6b6b;--soft:#ececec;--hero:#fff;--heroink:#000;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:light}
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,14,20&height=200&section=header&text=Kerima%20Mussa&fontSize=60&fontColor=ffffff&fontAlignY=38&desc=Business%20Analytics%20×%20Software%20×%20AI&descSize=20&descAlignY=60" width="100%" />
 
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=6929C4&center=true&vCenter=true&width=720&lines=Business+Analyst+%7C+Data+Analyst+%7C+Data+Ops;Software+Engineer+%7C+Full-Stack+%7C+AI+Builder;I+build+systems+that+don't+just+demo+well.;They+actually+work." alt="Typing SVG" />
-</a>
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:70px;height:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.6 Georgia,"Times New Roman",serif}
+h1,h2,h3{font-family:"Helvetica Neue",Arial,sans-serif;margin:0;line-height:1.1;letter-spacing:-.02em}
+a{color:inherit}.wrap{max-width:1060px;margin:0 auto;padding:0 22px}
+.ui,.k,.tags,button,label,.num{font-family:"Helvetica Neue",Arial,sans-serif}
+header.top{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 90%,transparent);backdrop-filter:blur(12px);border-bottom:1px solid var(--line);padding-top:env(safe-area-inset-top,0px)}
+header.top .wrap{display:flex;justify-content:space-between;align-items:center;height:56px}
+.logo{font:700 17px "Helvetica Neue",Arial,sans-serif;text-decoration:none}
+nav a{margin-left:18px;font:500 14px "Helvetica Neue",Arial,sans-serif;color:var(--mute);text-decoration:none}nav a:hover{color:var(--acc)}
+:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.hero{background:radial-gradient(circle at 88% 0%,color-mix(in srgb,var(--acc) 11%,transparent),transparent 55%),var(--hero);color:var(--heroink);border-bottom:1px solid var(--line)}
+.hero .wrap{display:grid;grid-template-columns:1.3fr 1fr;gap:48px;align-items:center;padding-top:72px;padding-bottom:64px}
+.eyebrow{color:var(--hot);font:700 13px "Helvetica Neue",Arial,sans-serif;letter-spacing:.14em;text-transform:uppercase;margin:0 0 16px}
+.hero h1{font-size:clamp(56px,10vw,112px);font-weight:800;line-height:.92;letter-spacing:-.04em}
+.hero h1 em{font-style:normal;position:relative;display:inline-block;color:var(--acc)}.hero h1 em::after{content:"";position:absolute;left:2%;right:6%;bottom:-4px;height:10px;border-radius:6px;background:var(--hot);transform:rotate(-1.5deg)}
+.tag{font:700 clamp(16px,2vw,21px) "Helvetica Neue",Arial,sans-serif;margin:22px 0 0;color:var(--mute);letter-spacing:.04em}.tag i{color:var(--hot);font-style:normal;margin:0 6px}
+.portrait{justify-self:center}.ph{overflow:hidden}.ph img{width:100%;height:100%;object-fit:cover;object-position:center top;display:block}.ph{width:min(300px,70vw);aspect-ratio:4/5;border-radius:150px 150px 22px 22px;background:linear-gradient(160deg,var(--soft),color-mix(in srgb,var(--hot) 20%,var(--soft)));border:1px solid var(--line);box-shadow:14px 14px 0 var(--hot);display:grid;place-items:center;font:800 88px "Helvetica Neue",Arial,sans-serif;color:var(--acc);letter-spacing:-.04em}
+.hero p.sub{opacity:.85;max-width:50ch;margin:20px 0 26px}
+.btn{display:inline-block;padding:11px 20px;border-radius:8px;font:700 15px "Helvetica Neue",Arial,sans-serif;text-decoration:none;margin:0 8px 8px 0;border:1.5px solid var(--hot)}
+.btn.p{background:#000;color:#fff}.btn.g{color:var(--heroink);border-color:var(--line)}.btn:hover{filter:brightness(1.1)}
+.stats{grid-column:1/-1;display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.stat{background:var(--soft);border:1px solid var(--line);border-radius:14px;padding:18px}
+.stat b{display:block;font:800 40px "Helvetica Neue",Arial,sans-serif;color:var(--hot);line-height:1}.stat span{font:14px "Helvetica Neue",Arial,sans-serif;opacity:.85}
+section{padding:72px 0 0}
+h2{font-size:clamp(28px,4vw,40px);margin-bottom:10px}.lead{color:var(--mute);max-width:62ch;margin:0 0 26px}
+.k{font-size:12.5px;color:var(--hot);font-weight:700;letter-spacing:.08em;text-transform:uppercase;margin-bottom:6px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:16px}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}.tags span{font-size:12.5px;padding:3px 10px;border-radius:99px;background:var(--soft);border:1px solid var(--line)}
+.note{font:13px "Helvetica Neue",Arial,sans-serif;color:var(--mute);margin:12px 0 0}
+/* dashboard */
+.dash{display:grid;grid-template-columns:1fr 280px;gap:16px}
+.seg{display:inline-flex;border:1px solid var(--line);border-radius:99px;overflow:hidden;margin-bottom:14px}
+.seg button{font-size:14px;padding:8px 16px;border:0;background:var(--card);color:var(--ink);cursor:pointer}
+.seg button[aria-pressed=true]{background:var(--acc);color:var(--bg)}
+svg.ch{width:100%;height:auto;display:block}svg.ch text{font:11px "Helvetica Neue",Arial,sans-serif;fill:var(--mute)}
+.bar{cursor:pointer;transition:opacity .2s}.bar:hover{opacity:.75}
+.side .big{font:800 44px "Helvetica Neue",Arial,sans-serif;color:var(--acc);line-height:1}
+.side p{margin:8px 0 18px;color:var(--mute);font-size:15px}
+.insight{background:var(--soft);border-radius:10px;padding:12px 14px;font-size:15px}
+/* whatif */
+.wi{display:grid;grid-template-columns:1fr 1fr;gap:28px}
+.sl{margin-bottom:18px}.sl label{display:flex;justify-content:space-between;font-size:14px;font-weight:700;margin-bottom:6px}
+input[type=range]{width:100%;accent-color:var(--hot)}
+.out{background:var(--ink);color:var(--bg);border-radius:12px;padding:22px;display:grid;gap:14px;align-content:center}
+.out b{display:block;font:800 38px "Helvetica Neue",Arial,sans-serif;color:#fff;line-height:1}.out span{font:14px "Helvetica Neue",Arial,sans-serif;opacity:.85}
+/* cases */
+.pp{display:grid;grid-template-columns:repeat(6,1fr);gap:8px;margin-bottom:18px}
+.pp div{background:var(--card);border:1px solid var(--line);padding:10px 6px;border-radius:10px;text-align:center;font:600 14px "Helvetica Neue",Arial,sans-serif}
+.pp b{display:block;color:var(--hot);font-size:20px}
+.cs{display:grid;grid-template-columns:1.1fr 1fr;gap:26px;align-items:center;margin-bottom:16px}
+.cs h3{font-size:24px;margin-bottom:10px}.cs p{margin:0 0 8px;font-size:16px}.cs p b{color:var(--acc);font-family:"Helvetica Neue",Arial,sans-serif}
+.hb{display:grid;grid-template-columns:86px 1fr 44px;gap:10px;align-items:center;font:14px "Helvetica Neue",Arial,sans-serif;margin:9px 0}
+.hb i{display:block;height:13px;border-radius:3px;background:var(--acc);width:0;transition:width .9s ease}.hb i.o{background:var(--mute);opacity:.5}.hb em{font-style:normal;color:var(--mute);text-align:right}
+.job{display:grid;grid-template-columns:190px 1fr;gap:26px;padding:20px 0;border-top:1px solid var(--line)}
+.job .co{font:700 15px "Helvetica Neue",Arial,sans-serif}.job .dt{font-size:14px;color:var(--mute)}
+.job h3{font-size:19px;color:var(--acc);margin-bottom:6px}.job p{margin:0;color:var(--mute);font-size:16px}
+.row{display:grid;grid-template-columns:90px 1fr;gap:6px 18px;padding:12px 0;border-top:1px solid var(--line)}.row b{color:var(--hot);font:700 14px "Helvetica Neue",Arial,sans-serif}.row small{display:block;color:var(--mute);font-size:14px}
+footer{margin:80px 0 0;border-top:1px solid var(--line);padding:28px 0 44px;color:var(--mute);font:14px "Helvetica Neue",Arial,sans-serif;display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
+.rv{opacity:0;transform:translateY(16px);transition:opacity .6s ease,transform .6s ease}.rv.in{opacity:1;transform:none}
+.pj{margin-bottom:18px;padding:26px}.pjh{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;align-items:flex-start;margin-bottom:18px}.pjh h3{font-size:24px}.pjh .tags{margin:0}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:28px;align-items:center}
+.pj p{margin:0 0 10px;font-size:16px}.pj p b{color:var(--acc);font-family:"Helvetica Neue",Arial,sans-serif}
+.pj ol{margin:0 0 14px;padding-left:20px;font-size:15.5px;color:var(--mute)}.pj li{margin-bottom:4px}
+.met{display:flex;gap:10px;flex-wrap:wrap}.met div{background:var(--soft);border-radius:10px;padding:10px 14px;font:13px "Helvetica Neue",Arial,sans-serif;color:var(--mute)}.met strong{display:block;font:800 22px "Helvetica Neue",Arial,sans-serif;color:var(--hot)}
+.vz{background:var(--soft);border-radius:12px;padding:18px}.vz h4{margin:0 0 10px;font:700 14px "Helvetica Neue",Arial,sans-serif}
+.flow{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin-bottom:12px;font:600 13px "Helvetica Neue",Arial,sans-serif}.flow span{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:6px 10px}.flow i{color:var(--hot);font-style:normal}
+.lgd{display:flex;gap:14px;font:12.5px "Helvetica Neue",Arial,sans-serif;color:var(--mute);margin-top:6px}.lgd s{display:inline-block;width:18px;height:3px;margin-right:6px;vertical-align:middle;text-decoration:none}
+.abt{display:grid;grid-template-columns:1.3fr 1fr;gap:28px}
+.detail{display:grid;grid-template-columns:1.1fr 1.3fr 1fr;gap:22px;margin-top:22px;padding-top:22px;border-top:1px solid var(--line)}.detail h5{margin:0 0 8px;font:700 12.5px Arial,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--hot)}.detail p{font-size:15px}.quote{background:var(--ink);color:var(--bg);border-radius:12px;padding:16px 18px;font-size:16px;line-height:1.4;align-self:start}.quote small{display:block;margin-top:10px;font:12px Arial,sans-serif;opacity:.75}.ico{width:28px;height:28px;vertical-align:-5px;margin-right:8px}.abt p{margin:0 0 12px;color:var(--mute)}
+.lvw .hb{grid-template-columns:104px 1fr 96px}.lvw .hb span{font-weight:700}.pref{background:var(--ink);color:var(--bg);border-radius:14px;padding:22px;margin-top:16px}.pref .k{color:var(--bg);opacity:.75}.pref .flow span{background:transparent;color:var(--bg);border-color:var(--bg)}.pref .flow i{color:var(--bg)}.pref p{margin:10px 0 0;font-size:15px;opacity:.85}
+@media(max-width:800px){.detail{grid-template-columns:1fr}.stats{grid-template-columns:1fr 1fr}.portrait{order:-1;margin-bottom:14px}.two,.abt{grid-template-columns:1fr}.hero .wrap,.dash,.wi,.cs{grid-template-columns:1fr}.hero .wrap{padding-top:44px}.pp{grid-template-columns:repeat(3,1fr)}.job{grid-template-columns:1fr;gap:6px}nav a:not(:last-child){display:none}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}.rv{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap"><a class="logo" href="#top">Kerima Mussa</a><nav><a href="#dash">Dashboard</a><a href="#lab">Try it</a><a href="#bi">BI Projects</a><a href="#skills">Skills</a><a href="#cases">Cases</a><a href="#proj">Projects</a><a href="#exp">Experience</a><a href="#lead">Leadership</a><a href="#contact">Contact</a></nav></div></header>
 
-<br><br>
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/kerima-mussa-a72735277)
-[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://kerima-001.github.io/portfolio/)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:kerimamusa2021@gmail.com)
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/kerima_kiki__)
-[![Spotify](https://img.shields.io/badge/Spotify-1DB954?style=for-the-badge&logo=spotify&logoColor=white)](https://open.spotify.com/user/31oarcnqsweujzbcnuzg3iy5liqy?si=fa6a3bc034ac4a18)
-
-**🎓 B.S. Computer Science · Minors in Business Analytics & Mathematics · UW-Superior, May 2026**
-
-![Open to Work](https://img.shields.io/badge/🟢_OPEN_TO-Analyst_%26_Engineering_Roles-2ea44f?style=for-the-badge)
-
+<div class="hero" id="top"><div class="wrap">
+<div>
+<p class="eyebrow">Hello, my name is</p>
+<h1>Kerima<br><em>Mussa</em></h1><p class="tag">Builder <i>·</i> Analyst <i>·</i> Leader</p>
+<p class="sub">Computer science graduate with a Business Analytics minor. I clean data, automate reporting and build dashboards that managers actually use. At Sheraton Hotels &amp; Resorts my tools cut manual reporting time by 40%.</p>
+<a class="btn p" href="mailto:kerimamusa2021@gmail.com">Get in touch</a><a class="btn g" href="https://linkedin.com/in/kerima-mussa-a72735277" target="_blank" rel="noopener">LinkedIn</a><a class="btn g" href="https://github.com/Kerima-001" target="_blank" rel="noopener">GitHub</a>
 </div>
+<div class="portrait"><div class="ph"><img src="data:image/jpeg;base64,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" alt="Portrait of Kerima Mussa"></div></div><div class="stats">
+<div class="stat"><b data-n="40" data-s="%">0</b><span>less manual reporting time</span></div>
+<div class="stat"><b data-n="17" data-s="%">0</b><span>faster LLM inference (GAO Tek)</span></div>
+<div class="stat"><b data-n="65" data-s="+">0</b><span>students led as cohort leader</span></div>
+<div class="stat"><b data-n="7" data-s="">0</b><span>internships and technical roles</span></div>
+</div></div></div>
 
-<br>
+<main class="wrap">
+<section id="dash"><h2>Interactive hotel dashboard</h2>
+<p class="lead">The kind of occupancy and guest satisfaction view I built at Sheraton. Switch the metric and click any month for a reading.</p>
+<div class="dash rv">
+<div class="card"><div class="seg" role="group" aria-label="Metric"><button id="m0" aria-pressed="true">Occupancy %</button><button id="m1" aria-pressed="false">Guest score</button></div><div id="chart"></div><p class="note">Illustrative sample data, not real hotel figures.</p></div>
+<div class="card side"><div class="k" id="sk">Peak month</div><div class="big" id="sv">–</div><p id="sd"></p><div class="insight" id="si">Click a bar to see how that month compares with the yearly average.</div></div>
+</div></section>
 
-## ⚡ Where I Fit
-
-I sit at the intersection of **data, business, and engineering**. I can talk to the stakeholder *and* ship the code. Currently a **Software Engineer at Perfect Solutions Group**, and always interested in roles across the spectrum:
-
-<div align="center">
-
-| 📊 Business & Data | 💻 Software & Engineering | 🤖 AI & Automation |
-|:---:|:---:|:---:|
-| Business Analyst | Software Engineer | AI / ML Engineer |
-| Data Analyst | Full-Stack Developer | Automation Engineer |
-| Data Operations | Backend / API Developer | Applied AI Builder |
-| BI & Reporting | Mobile Developer | Data Engineer |
-
+<section id="lab"><h2>Try the analysis</h2>
+<p class="lead">Two small tools that mirror my real work. Move the sliders and watch the numbers change.</p>
+<div class="card wi rv">
+<div><h3 style="font-size:20px;margin-bottom:14px">What does automation save?</h3>
+<div class="sl"><label for="r1">Manual reporting hours per week <span id="o1"></span></label><input id="r1" type="range" min="2" max="30" value="10"></div>
+<div class="sl"><label for="r2">Time cut by automation <span id="o2"></span></label><input id="r2" type="range" min="10" max="80" value="40"></div>
+<div class="sl"><label for="r3">Staff cost per hour <span id="o3"></span></label><input id="r3" type="range" min="15" max="80" value="25"></div>
+<p class="note">Defaults use the real 40% result from Sheraton. Hours and cost are example inputs.</p></div>
+<div class="out"><div><b id="h1">0</b><span>hours saved per year</span></div><div><b id="h2">$0</b><span>labor cost saved per year</span></div><div><b id="h3">0</b><span>working days given back</span></div></div>
 </div>
-
-<br>
-
-## 📈 At a Glance
-
-<div align="center">
-
-| 🔥 **40%** | 🚀 **17%** | 👥 **65+** | 💼 **7** |
-|:---:|:---:|:---:|:---:|
-| less manual reporting time after automating data collection at Sheraton | faster LLM inference from custom CUDA & Triton kernels at GAO Tek | students led as a Tutor Cohort Leader | internships & technical roles |
-
-</div>
-
-<br>
-
-## 👋 About Me
-
-I grew up watching technology reshape everything around me, and I wanted to be part of building it. I didn't always have the perfect path or all the resources. I figured things out, stayed curious, and kept shipping.
-
-I'm a computer science graduate who thinks in **Python first**, from FastAPI backends and ML pipelines to signal processing, database automation, and quantum machine learning experiments. I pair the engineering side (Python, SQL, REST APIs, automation) with the business side (KPIs, budgets, stakeholder reporting). I care more about whether something actually *works* than whether it looks good in a five-minute demo.
-
-```python
-class Kerima:
-    degree      = "B.S. Computer Science · Business Analytics & Math Minors"
-    languages   = ["Python", "SQL", "JavaScript", "Java"]
-    frameworks  = ["React", "Node.js", "FastAPI", "Flask", "Flutter", "LangChain"]
-    analytics   = ["Power BI", "Excel", "KPI reporting", "dashboards"]
-    superpowers = ["turning raw data into decisions", "automating the boring stuff", "shipping end to end"]
-    currently   = "Software Engineer · building things that matter"
-    looking_for = ["analyst roles", "engineering roles", "AI roles", "internships"]
-
-    def ship(self):
-        return "consistent, intentional, documented commits"
-```
-
-<br>
-
-## 💼 Experience
-
-| Role | Company | What I did |
-|---|---|---|
-| **Software Engineer** *(Sep 2026 - Present)* | Perfect Solutions Group | Build full-stack apps with React, Node.js and Flask. REST and GraphQL APIs, JWT/OAuth auth, tests, and CI/CD pipelines. |
-| **Software Systems Intern** | Sheraton Hotels & Resorts | Python + SQL reporting pipeline and occupancy/guest satisfaction dashboards. Cut reporting time by 40%. |
-| **Research Assistant** | Boreal Waters Community Foundation | Cleaned and analyzed large datasets on federal funding and policy changes, then presented to policymakers. |
-| **AI & Web Developer Intern** | GAO Tek Inc. | Custom CUDA/Triton kernels for 17% faster LLM inference, plus an AI documentation system with LangChain. |
-| **Technology Sales Development Intern** | CUTCO Cutlery | Grew revenue with data-informed outreach and client relationship management. |
-| **IT Help Desk** | Sheraton Hotels & Resorts | Troubleshot hotel systems and supported staff. |
-| **Software Development Intern** | GAO Tek Inc. | Python and REST API apps, CI/CD workflows on AWS. |
-
-<br>
-
-## 📊 Business Analytics Work
-
-The analyst side of what I do: turning raw data into reports people actually use.
-
-- 🏨 **Reporting automation (Sheraton):** replaced repeated manual data entry with a Python + SQL pipeline, cutting reporting time by 40% and removing recurring errors.
-- 📉 **Occupancy & guest satisfaction dashboards:** gave managers a live view instead of a weekly spreadsheet rebuild.
-- 🏛️ **Funding & policy research (Boreal Waters):** integrated large datasets and presented clear findings to policymakers and community groups.
-- 🔍 **Billing anomaly checks (capstone):** compared scraped records against expected billing and flagged outliers for review.
-
-**Concept projects in my [portfolio](https://kerima-001.github.io/portfolio/)** (interactive demos on sample data): executive sales dashboard, sales forecasting with confidence range, budget vs actual variance tracker, income statement simulator, financing decision calculator, stakeholder influence map, audience-based report builder, break-even and pricing analysis, accounts receivable aging, cash runway planner, and cost-benefit / NPV case.
-
-<br>
-
-## 🛠️ What I Build
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### 🔮 RetentionIQ Pro
-A full-stack churn prediction platform. Trains a scikit-learn model on customer behavior (spend, support tickets, tenure, satisfaction) and serves live predictions through an interactive React dashboard. Includes an experimental Qiskit quantum SVM benchmarked against the classical model.
-
-`Python` `React` `FastAPI` `SQLite` `scikit-learn` `Qiskit`
-
-</td>
-<td width="50%" valign="top">
-
-### 🌱 EcoSense AI
-A real-time acoustic carbon monitor that runs on nothing but a microphone. Uses FFT, RMS amplitude, and zero-crossing rate to estimate occupancy, HVAC load, device activity, and hourly CO₂ output.
-
-`Python` `NumPy` `sounddevice` `FFT` `Signal Processing`
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 🚨 Campus Safety Alert App
-A full-stack mobile safety platform. Location-aware alerts, incident reporting with GPS and photos, a live safety map, one-tap SOS, and a real-time staff dashboard.
-
-`Flutter` `Python` `FastAPI` `PostgreSQL` `Firebase` `Google Maps API`
-
-</td>
-<td width="50%" valign="top">
-
-### 🏫 Department Operations Platform
-Academic administration system covering budgets, faculty, scheduling, inventory, research grants, student payroll, and travel, with a Chart.js analytics dashboard.
-
-`Python` `FastAPI` `SQLAlchemy` `SQLite` `Chart.js` `JavaScript`
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 📝 AI Documentation System
-Automatically generates API docs, summarizes codebases, and adds inline comments, so teams can focus on shipping features.
-
-`Python` `LangChain` `FastAPI` `NLP`
-
-</td>
-<td width="50%" valign="top">
-
-### 🎓 AI Course Schedule (Senior Capstone)
-Scrapes live course availability and institutional APIs, recommends courses from a student's history and degree requirements, and flags billing anomalies. Built with guidance from Dr. Steven Rosenberg.
-
-`Python` `Selenium` `REST APIs` `Automation`
-
-</td>
-</tr>
-</table>
-
-<br>
-
-## 🧰 Tech Stack
-
-<div align="center">
-
-**Languages**
-
-![Python](https://img.shields.io/badge/Python-3572A5?style=for-the-badge&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
-![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white)
-![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-
-**Frameworks & Libraries**
-
-![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
-![LangChain](https://img.shields.io/badge/LangChain-121212?style=for-the-badge&logo=chainlink&logoColor=white)
-![Qiskit](https://img.shields.io/badge/Qiskit-6929C4?style=for-the-badge&logo=ibm&logoColor=white)
-
-**Data & Infrastructure**
-
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
-![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white)
-![Azure](https://img.shields.io/badge/Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-
-**Tools**
-
-![Selenium](https://img.shields.io/badge/Selenium-43B02A?style=for-the-badge&logo=selenium&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
-
-</div>
-
-<br>
-
-## 📊 GitHub Stats
-
-<div align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=Kerima-001&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Kerima-001&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117" />
-
-<img src="https://streak-stats.demolab.com?user=Kerima-001&theme=tokyonight&hide_border=true&background=0d1117" />
-
-</div>
-
-<br>
-
-## 🏆 Recognition, Certifications & Leadership
-
-- 🥇 **Dean's List** (2×) · **Junior Achievement Recognition**, School of Business and Economics (2024-25) · **Khalte & Rhodes Scholar** (2025-26)
-- 📜 **Letter of Recognition for Undergraduate Research**, Boreal Waters Community Foundation
-- 🎖️ **Certifications:** Microsoft Azure Essentials · Career Essentials in Cybersecurity · GitHub Copilot for Developers
-- 🧑‍💻 **President**, Mathematics & Computer Science Club, and organizer of the department's first hackathon
-- 🤝 **Tutor Cohort Leader** (65+ students) · Student Ambassador Lead · Resident Assistant
-
-I believe the best engineers (and analysts) lift the people around them. That matters to me as much as the code does.
-
-<br>
-
-## ☕ Beyond the Code
-
-I read constantly. I travel when I can and love seeing how different cultures approach the same problems in different ways. I mentor because someone once mentored me, and I don't take that lightly. I drink too much coffee, and I have more side-project ideas than hours in the day. I think that's probably a good sign.
-
-<br>
-
-<div align="center">
-
-### 🚀 Let's build something that works
-
-[![LinkedIn](https://img.shields.io/badge/Let's_Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/kerima-mussa-a72735277)
-[![Portfolio](https://img.shields.io/badge/See_My_Work-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://kerima-001.github.io/portfolio/)
-[![Email](https://img.shields.io/badge/Say_Hi-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:kerimamusa2021@gmail.com)
-[![Spotify](https://img.shields.io/badge/My_Playlists-1DB954?style=for-the-badge&logo=spotify&logoColor=white)](https://open.spotify.com/user/31oarcnqsweujzbcnuzg3iy5liqy?si=fa6a3bc034ac4a18)
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,14,20&height=100&section=footer" width="100%" />
-
-</div>
+<div class="card rv" style="margin-top:16px"><h3 style="font-size:20px;margin-bottom:4px">Billing anomaly checker</h3>
+<p class="note" style="margin:0 0 12px">From my capstone. Drag the threshold to decide how far a batch can drift from expected billing before it is flagged.</p>
+<div class="sl" style="max-width:420px"><label for="th">Flag batches beyond ± <span id="tv"></span></label><input id="th" type="range" min="1" max="9" step=".5" value="5"></div>
+<div id="cap"></div><p class="note" id="capn"></p></div>
+</section>
+
+<section id="cases"><h2>Business scenarios</h2>
+<p class="lead">Every case follows the same path.</p>
+<div class="pp rv" id="pipe"></div><div id="cs"></div><p class="note">Charts use illustrative sample data unless a real result is stated.</p></section>
+
+<section id="bi"><h2>Business analytics project ideas</h2>
+<p class="lead">Eleven business, accounting, finance and stakeholder projects, each built here as a working demo you can play with: a Power BI style dashboard, forecasting, budgeting, accounting and financing. The Power BI versions are the next step for each.</p>
+<div id="bi-g"></div><p class="note">All numbers are illustrative sample data, not real company figures. These are concept projects, not client work.</p></section>
+
+<section id="skills"><h2>Skills &amp; languages</h2>
+<p class="lead">What I code in, how comfortable I am with each language, and the tools I use around it.</p>
+<div class="card rv"><h3 style="font-size:20px;margin-bottom:12px">Programming languages</h3><div class="lvw" id="lang"></div><p class="note">Proficiency is self-rated: Advanced means I build and ship with it daily, Proficient means comfortable on real projects, Working means I use it for specific tasks.</p></div>
+<div class="grid rv" id="skg" style="margin-top:16px"></div>
+<div class="pref rv"><div class="k">My preferred stack</div><div class="flow"><span>Python</span><i>+</i><span>FastAPI</span><i>+</i><span>React</span><i>+</i><span>PostgreSQL</span><i>+</i><span>GitHub Actions</span></div><p>My default for new projects: Python for the data and logic, FastAPI for the API, React for the dashboard, PostgreSQL for storage, and automated testing and deployment from day one.</p></div>
+</section>
+
+<section id="proj"><h2>Project deep dives</h2>
+<p class="lead">Seven projects, each with the problem, the steps I took, what I learned and a view of the data. Visuals use illustrative sample data unless a real result is stated.</p><div id="pj"></div></section>
+
+<section id="about"><h2>About me</h2><div class="abt rv"><div><p>I started coding to build things that matter, and analytics is where that turned practical: a clean dataset and a clear chart can change what a team decides on Monday morning.</p><p>I graduated from the <strong>University of Wisconsin-Superior</strong> in May 2026 with a B.S. in Computer Science and a minor in Business Analytics and Mathematics. I pair the engineering side (Python, SQL, REST APIs, automation) with the business side (KPIs, budgets, stakeholder reporting).</p><p>I also lead. I was President of the Math &amp; Computer Science Club and a tutor cohort leader supporting 65+ students, and I explain numbers to non-technical people for a living.</p></div><div class="card"><div class="k">Currently exploring</div><p style="margin:0">Forecasting and predictive modeling, cloud data tools on Azure, cybersecurity fundamentals and AI-assisted analytics workflows.</p></div></div></section>
+
+<section id="exp"><h2>Experience</h2><div id="jobs"></div>
+<h3 style="margin:40px 0 14px;font-size:22px">Toolkit</h3>
+<div class="card rv"><div class="tags" style="margin:0" id="tools"></div></div></section>
+
+<section id="lead"><h2>Leadership &amp; school work</h2>
+<p class="lead">Since 2022 I have held leadership, mentoring and administrative roles at UW-Superior. They taught me to run budgets, organize people and explain things clearly.</p>
+<div class="met rv" style="margin-bottom:10px"><div><strong>65+</strong>students led as cohort leader</div><div><strong>7</strong>campus roles</div><div><strong>3+ yrs</strong>of campus work</div><div><strong>1st</strong>department hackathon organized</div></div>
+<div id="lead-j"></div></section>
+
+<section id="more"><h2>Recognition</h2><div id="awards"></div>
+<div class="grid" style="margin-top:22px" id="certs"></div></section>
+
+<section id="contact"><h2>Let’s talk data</h2><div class="grid">
+<a class="card" href="mailto:kerimamusa2021@gmail.com"><div class="k">Email</div>kerimamusa2021@gmail.com</a>
+<a class="card" href="https://linkedin.com/in/kerima-mussa-a72735277" target="_blank" rel="noopener"><div class="k">LinkedIn</div>linkedin.com/in/kerima-mussa</a>
+<a class="card" href="https://github.com/Kerima-001" target="_blank" rel="noopener"><div class="k">GitHub</div>github.com/Kerima-001</a></div></section>
+<footer><span>© 2026 Kerima Mussa</span><span>B.S. Computer Science · Minor: Business Analytics · UW-Superior</span></footer>
+</main>
+
+<script>
+var $=function(i){return document.getElementById(i)};
+function tg(a){return '<div class="tags">'+a.map(function(x){return '<span>'+x+'</span>'}).join('')+'</div>'}
+var M="Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec".split(" ");
+/* count-up */
+function cu(el){var n=+el.dataset.n,s=el.dataset.s,t0=null;if(matchMedia('(prefers-reduced-motion: reduce)').matches){el.textContent=n+s;return}
+function f(t){if(!t0)t0=t;var p=Math.min((t-t0)/1100,1);el.textContent=Math.round(n*(1-Math.pow(1-p,3)))+s;if(p<1)requestAnimationFrame(f)}requestAnimationFrame(f)}
+document.querySelectorAll('[data-n]').forEach(cu);
+/* dashboard */
+var D=[{n:'Occupancy %',v:[58,61,67,72,78,86,91,89,80,73,64,70],a:40,b:100,u:'%',f:0},{n:'Guest score',v:[4.2,4.2,4.3,4.4,4.4,4.5,4.6,4.5,4.4,4.4,4.3,4.4],a:3.8,b:4.8,u:'/5',f:1}],cm=0,sel=-1;
+function draw(){var d=D[cm],v=d.v,avg=v.reduce(function(x,y){return x+y},0)/12,mx=Math.max.apply(null,v),mi=v.indexOf(mx),mn=Math.min.apply(null,v);
+var s='<svg class="ch" viewBox="0 0 600 250" role="img" aria-label="Monthly '+d.n+' sample chart">';
+var ay=200-(avg-d.a)/(d.b-d.a)*180;
+v.forEach(function(x,i){var h=(x-d.a)/(d.b-d.a)*180,px=40+i*45,on=i===sel;s+='<rect class="bar" tabindex="0" role="button" aria-label="'+M[i]+' '+x.toFixed(d.f)+d.u+'" data-i="'+i+'" x="'+px+'" y="'+(200-h)+'" width="32" height="'+h+'" rx="4" style="fill:var('+(on||(sel<0&&i===mi)?'--acc':'--line')+')"/><text x="'+(px+16)+'" y="220" text-anchor="middle">'+M[i]+'</text><text x="'+(px+16)+'" y="'+(194-h)+'" text-anchor="middle" style="fill:var(--ink)">'+x.toFixed(d.f)+'</text>'});
+s+='<line x1="34" x2="595" y1="'+ay+'" y2="'+ay+'" stroke="var(--ink)" stroke-dasharray="5 4" opacity=".6"/><text x="595" y="'+(ay-5)+'" text-anchor="end">avg '+avg.toFixed(d.f?2:1)+'</text></svg>';
+$('chart').innerHTML=s;$('m0').setAttribute('aria-pressed',cm==0);$('m1').setAttribute('aria-pressed',cm==1);
+var k=sel<0?mi:sel;$('sk').textContent=(sel<0?'Peak month: ':'Selected: ')+M[k];$('sv').textContent=v[k].toFixed(d.f)+d.u;
+var diff=v[k]-avg;$('sd').textContent=(diff>=0?'+':'')+diff.toFixed(d.f?2:1)+' vs yearly average';
+$('si').textContent=sel<0?'Click a bar to see how that month compares with the yearly average.':(diff>2*(d.f?.05:1)?M[k]+' runs above average, a good window for premium pricing.':diff<-2*(d.f?.05:1)?M[k]+' runs below average, a candidate for targeted offers.':M[k]+' sits close to average.');
+$('chart').querySelectorAll('.bar').forEach(function(b){b.onclick=function(){sel=+b.dataset.i;draw()};b.onkeydown=function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();sel=+b.dataset.i;draw();$('chart').querySelector('[data-i="'+sel+'"]').focus()}}})}
+$('m0').onclick=function(){cm=0;sel=-1;draw()};$('m1').onclick=function(){cm=1;sel=-1;draw()};draw();
+/* what-if */
+function wi(){var h=+$('r1').value,p=+$('r2').value,c=+$('r3').value;$('o1').textContent=h+' hrs';$('o2').textContent=p+'%';$('o3').textContent='$'+c;
+var sv=h*p/100*50;$('h1').textContent=Math.round(sv).toLocaleString();$('h2').textContent='$'+Math.round(sv*c).toLocaleString();$('h3').textContent=(sv/8).toFixed(1)}
+['r1','r2','r3'].forEach(function(i){$(i).oninput=wi});wi();
+/* anomaly */
+var vv=[0.4,1.1,-0.6,7.8,0.9,-1.2,6.3,0.5,-0.3,1.4];
+function an(){var t=+$('th').value,n=0;$('tv').textContent=t+'%';
+var s='<svg class="ch" viewBox="0 0 600 200" role="img" aria-label="Sample billing variance by batch with threshold">';var ty=100-t*10;
+s+='<rect x="30" y="'+ty+'" width="560" height="'+(t*20)+'" style="fill:var(--soft)"/><line x1="30" x2="590" y1="100" y2="100" stroke="var(--mute)"/>';
+vv.forEach(function(x,i){var f=Math.abs(x)>t;if(f)n++;var h=Math.abs(x)*10,px=48+i*55;s+='<rect x="'+px+'" y="'+(x>0?100-h:100)+'" width="34" height="'+h+'" rx="3" style="fill:var('+(f?'--acc':'--line')+');transition:fill .2s"/><text x="'+(px+17)+'" y="'+(x>0?94-h:112+h)+'" text-anchor="middle">'+(x>0?'+':'')+x+'%</text><text x="'+(px+17)+'" y="195" text-anchor="middle">Batch '+(i+1)+'</text>'});
+$('cap').innerHTML=s+'</svg>';$('capn').textContent=n+' of 10 batches flagged for review at ±'+t+'%. Sample data. Too tight a line creates false alarms, too loose misses real errors.'}
+$('th').oninput=an;an();
+/* cases */
+$('pipe').innerHTML=['Question','Collect','Clean','Analyze','Visualize','Act'].map(function(s,i){return '<div><b>'+(i+1)+'</b>'+s+'</div>'}).join('');
+function hb(a){return a.map(function(r){return '<div class="hb"><span>'+r[0]+'</span><div><i class="'+(r[3]||'')+'" data-w="'+(r[1]/r[4]*100)+'"></i></div><em>'+r[2]+'</em></div>'}).join('')}
+var CS=[
+['Sheraton Hotels &amp; Resorts','Reporting bottleneck','Managers waited days for occupancy and guest reports that staff rebuilt by hand every week.','I mapped the manual steps, then built a Python and SQL pipeline to collect and clean the data and feed live dashboards.','Manual reporting time fell 40% and recurring data entry errors stopped.','Python · SQL · Dashboards',hb([['Before',100,'100','o',100],['After',60,'60','',100]])+'<p class="note">Reporting time, indexed to 100. Real result.</p>'],
+['Boreal Waters Community Foundation','Funding and policy research','Community groups needed evidence of how federal funding changes affected Northeast Minnesota.','I collected, cleaned and integrated large datasets, analyzed the trends and built clear visuals.','Presented findings to policymakers and community groups and earned a Letter of Recognition for Undergraduate Research.','Data cleaning · Visualization · Reporting','<div style="font:700 56px/1 Helvetica Neue,Arial,sans-serif;color:var(--hot)">3</div><p style="margin:6px 0 0">audiences reached: researchers, policymakers and community groups</p>'],
+['Department budget tool','Budget planning','Spending sat in scattered spreadsheets, so leaders could not see where money went.','I built a resource and budget tool that stores purchases by category and reports automatically.','One shared view of spending and much faster budget reports.','Python · SQL · Automation',hb([['Equipment',38,'38%','',40],['Software',24,'24%','',40],['Wages',22,'22%','',40],['Events',10,'10%','o',40],['Other',6,'6%','o',40]])+'<p class="note">Budget share by category. Sample data.</p>'],
+['Capstone project','Catching billing errors','Tuition charges were checked against expected billing by hand and mistakes were easy to miss.','I scraped tuition records with Selenium, served them through a REST API and flagged batches that drifted from expected billing.','Only a few records needed human review and the checks ran automatically.','Python · Selenium · REST API',hb([['Scraped',1000,'1,000','',1000],['Validated',940,'940','',1000],['Compared',920,'920','',1000],['Flagged',18,'18','o',1000]])+'<p class="note">Records left at each step. Sample data.</p>']];
+$('cs').innerHTML=CS.map(function(s){return '<div class="card cs rv"><div><div class="k">'+s[0]+'</div><h3>'+s[1]+'</h3><p><b>Situation.</b> '+s[2]+'</p><p><b>What I did.</b> '+s[3]+'</p><p><b>Result.</b> '+s[4]+'</p>'+tg(s[5].split(' · '))+'</div><div>'+s[6]+'</div></div>'}).join('');
+/* experience */
+var J=[['Perfect Solutions Group','Sep 2026 - Present','Software Engineer','Build full stack web applications using React, Node.js and Flask. Develop REST and GraphQL APIs and work with SQL and NoSQL databases. Implement secure authentication with JWT and OAuth, write tests and support CI/CD pipelines for cloud deployment. Focused on reliable, secure and user friendly applications, working with developers and product teams.',['React','Node.js','Flask','REST / GraphQL','SQL / NoSQL','JWT / OAuth','CI/CD']],
+['Sheraton Hotels &amp; Resorts','Sep 2025 - Mar 2026','Software Systems Intern','Built a Python and SQL pipeline for data collection and reporting, cutting manual reporting time by 40%. Built occupancy and guest satisfaction dashboards.',['Python','SQL','Dashboards']],
+['Boreal Waters Community Foundation','May 2025 - Oct 2025','Research Assistant','Cleaned and integrated large datasets to study federal funding and policy changes in Northeast Minnesota, then presented to policymakers.',['Data cleaning','Visualization']],
+['GAO Tek Inc.','Jun 2025 - Aug 2025','AI &amp; Web Developer Intern','Developed CUDA and Triton kernels that raised LLM inference speed by 17% and built tools to analyze kernel performance.',['CUDA','Triton','PyTorch']],
+['CUTCO Cutlery','Aug 2024 - Dec 2024','Technology Sales Development Intern','Grew revenue with data-informed outreach and client relationship management, consistently exceeding sales targets.',['Client relations','Sales data']],
+['Sheraton Hotels &amp; Resorts','Apr 2024 - Jan 2025','IT Help Desk','Troubleshot hotel systems and supported staff, resolving issues quickly to keep operations running.',['Technical support','Troubleshooting']],
+['GAO Tek Inc.','May 2024 - Sep 2024','Software Development Intern','Built and maintained applications with Python, REST APIs and web technologies. Set up CI/CD workflows on AWS to automate testing and deployment.',['Python','REST APIs','AWS','CI/CD']]];
+$('jobs').innerHTML=J.map(function(j){return '<div class="job rv"><div><div class="co">'+j[0]+'</div><div class="dt">'+j[1]+'</div></div><div><h3>'+j[2]+'</h3><p>'+j[3]+'</p>'+tg(j[4])+'</div></div>'}).join('');
+$('tools').innerHTML=['SQL','Python and pandas','Data cleaning','Data integration','KPI reporting','Dashboards','Report automation','Trend analysis','Predictive modeling','Excel','Stakeholder presentations'].map(function(x){return '<span>'+x+'</span>'}).join('');
+var A=[['2×','Dean’s List','UW-Superior'],['2024-25','Junior Achievement Recognition','School of Business and Economics, for excellence in Business Analytics'],['2025-26','Khalte &amp; Rhodes Scholar','UW-Superior, for academic merit and leadership'],['Research','Letter of Recognition for Undergraduate Research','Boreal Waters Community Foundation']];
+$('awards').innerHTML=A.map(function(a){return '<div class="row"><b>'+a[0]+'</b><div><strong>'+a[1]+'</strong><small>'+a[2]+'</small></div></div>'}).join('');
+$('certs').innerHTML=[['Microsoft Azure Essentials','LinkedIn Learning'],['Career Essentials in Cybersecurity','Microsoft and LinkedIn'],['GitHub Copilot for Developers','LinkedIn Learning']].map(function(c){return '<div class="card"><div class="k">Certificate</div><strong>'+c[0]+'</strong><p class="note" style="margin:4px 0 0">'+c[1]+'</p></div>'}).join('');
+/* BI projects */
+var add=function(a,b){return a+b};
+var IC={bars:'<rect x=3 y=12 width=4 height=9 /><rect x=10 y=6 width=4 height=15 /><rect x=17 y=9 width=4 height=12 />',trend:'<path d=M3,17L9,11L13,14L21,5 fill=none stroke=currentColor stroke-width=2 />',wallet:'<rect x=3 y=6 width=18 height=13 rx=2 fill=none stroke=currentColor stroke-width=2 /><circle cx=16 cy=12.5 r=1.5 />',calc:'<rect x=5 y=3 width=14 height=18 rx=2 fill=none stroke=currentColor stroke-width=2 /><path d=M8,7H16M8,12H9M12,12H13M16,12H17M8,16H9M12,16H13M16,16H17 stroke=currentColor stroke-width=2 fill=none />',coin:'<circle cx=12 cy=12 r=9 fill=none stroke=currentColor stroke-width=2 /><path d=M12,7V17M9,9.5H14M9.5,14.5H15 stroke=currentColor stroke-width=2 fill=none />',people:'<circle cx=8 cy=8 r=3 /><circle cx=16 cy=9 r=2.5 /><path d=M2,20C2,14,14,14,14,20Z /><path d=M14,20C14,15.5,22,15.5,22,20Z />',chat:'<path d=M4,5H20V16H10L5,20V16H4Z fill=none stroke=currentColor stroke-width=2 />',scale:'<path d=M12,4V20M6,20H18M5,8H19M5,8L2,14H8ZM19,8L16,14H22Z fill=none stroke=currentColor stroke-width=2 />',clock:'<circle cx=12 cy=12 r=9 fill=none stroke=currentColor stroke-width=2 /><path d=M12,7V12L15.5,14 fill=none stroke=currentColor stroke-width=2 />',doc:'<rect x=5 y=3 width=14 height=18 rx=2 fill=none stroke=currentColor stroke-width=2 /><path d=M8,9H16M8,13H16M8,17H13 stroke=currentColor stroke-width=2 fill=none />',target:'<circle cx=12 cy=12 r=9 fill=none stroke=currentColor stroke-width=2 /><circle cx=12 cy=12 r=4 fill=none stroke=currentColor stroke-width=2 /><circle cx=12 cy=12 r=1 />'};
+var DT={'Executive Sales Dashboard':{c:'bars',s:'Picture a sales manager on Monday morning. Instead of opening five spreadsheets, she opens one page and sees which region is winning, which month was the best, and where profit is slipping.',f:['Sales data','Clean in SQL','Model in Power BI','DAX measures','One page dashboard'],l:'I learn to turn a long list of orders into one clear picture.',i:'East earns the best margin at 25%, while South keeps only 18 cents of every dollar.'},
+'Sales Forecast with Confidence Range':{c:'trend',s:'Every manager asks the same question: what happens next month? This project looks at the last twelve months, draws the trend forward, and shows a grey range so nobody mistakes a guess for a promise.',f:['12 months of sales','Find the trend','Project forward','Add uncertainty band','Share with team'],l:'I learn that a forecast without a range is just a number with false confidence.',i:'Sales keep trending up month after month, so plan stock for the high end of the grey band.'},
+'Budget vs Actual Variance Tracker':{c:'wallet',s:'Money rarely goes wrong all at once. It leaks a little in travel, a little in events. This tracker puts every category next to its budget so the leaks show up while they are still small.',f:['Budgets','Actual spending','Calculate variance','Set alert line','Flag overruns'],l:'I learn how to set an alert line that catches real problems without crying wolf.',i:'Travel is 55% over budget, yet total spending is only about 6% over, so the problem hides inside the total.'},
+'Income Statement Simulator':{c:'calc',s:'Owners always ask: if sales go up a little, how much more do I keep? This simulator is a profit and loss statement you can touch. Move one slider and every line below it changes.',f:['Revenue','Minus cost of goods','Gross profit','Minus expenses','Operating income'],l:'I learn to read a P&L from top to bottom and find where margin is lost.',i:'One extra point of cost of goods removes about $11K of profit, while a 1% sales gain adds back only about $5K.'},
+'Financing Decision Calculator':{c:'coin',s:'Borrowing money is only smart if the project earns more than the loan costs. This calculator puts the loan payment next to the expected return so the decision is not a gut feeling.',f:['Loan amount','Rate and term','Monthly payment','Expected return','Net gain'],l:'I learn to compare the cost of money with what the money can earn.',i:'At a 12% return the project easily beats a 7% loan, but near a 3% return the interest wins.'},
+'Stakeholder Influence Map':{c:'people',s:'Every project has people who can stop it and people who just want to hear about it. Mixing them up wastes time. This map sorts everyone by power and interest so I know who needs a meeting and who needs a short email.',f:['List stakeholders','Score power','Score interest','Place on grid','Plan messages'],l:'I learn that good communication is planned, not improvised.',i:'The auditors have high power but low interest, so a short monthly note keeps them on our side.'},
+'Audience-Based Report Builder':{c:'chat',s:'Executives read the headline, finance reads the numbers, and operations wants to know what to do tomorrow. One report for everyone helps no one. This builder shows how the same facts become three different messages.',f:['One fact base','Pick the audience','Choose the KPIs','Write the headline','End with an ask'],l:'I learn to end every report with a clear ask.',i:'The executive sees growth, finance sees overspend, and operations sees saved time, all from the same data.'},
+'Break-Even and Pricing Analysis':{c:'scale',s:'Before a shop launches a product, someone must answer: how many do we need to sell just to break even? This tool answers that and shows what a small price change does to the answer.',f:['Fixed costs','Price and unit cost','Contribution per unit','Break-even units','Profit line'],l:'I learn why the first sales only pay the bills and the later ones become profit.',i:'At $60 a unit with $25 cost, we need about 1,429 sales before the first dollar of profit.'},
+'Accounts Receivable Aging Report':{c:'doc',s:'An invoice that is 90 days late is rarely paid. This report sorts unpaid invoices by age so the finance team calls the right customers first.',f:['Open invoices','Group by age','Spot the old ones','Call and collect','Track monthly'],l:'I learn that cash tied up in late invoices is a hidden cost.',i:'Collecting overdue invoices 30% faster frees about $99K in cash.'},
+'Cash Runway Planner':{c:'clock',s:'Many good businesses fail because the cash ran out before the customers arrived. This planner shows the month the money hits zero, so there is still time to act.',f:['Starting cash','Monthly costs','Revenue growth','Month by month balance','Runway date'],l:'I learn that growth speed matters as much as how much cash you start with.',i:'With $400K and $60K monthly costs, cash lasts about a year with no growth and 14 months with 3% growth.'},
+'Cost-Benefit and NPV Case':{c:'target',s:'Everyone loves a project until someone asks if it pays back. This case counts the cost today, the benefits over the years, and discounts them because a dollar later is worth less than a dollar now.',f:['Investment','Yearly benefit','Discount to today','Cumulative cash','Go or no go'],l:'I learn to defend a decision with numbers stakeholders can follow.',i:'A $120K project earning $45K a year pays back in 2.7 years and is worth about $60K in today’s money.'}};
+function ico(t){var d=DT[t];return d?'<svg class="ico" viewBox="0 0 24 24" aria-hidden="true" style="fill:currentColor">'+IC[d.c]+'</svg>':''}
+function dt(t){var d=DT[t];if(!d)return '';return '<div class=detail><div><h5>The story</h5><p>'+d.s+'</p></div><div><h5>How it works</h5><div class=flow>'+d.f.map(function(x,i){return (i?'<i>→</i>':'')+'<span>'+x+'</span>'}).join('')+'</div><p class=note>'+d.l+'</p></div><div class=quote>“'+d.i+'”<small>Example insight this project can give</small></div></div>'}
+function sld(id,l,a,b,v,s,u){return '<div class="sl"><label for="'+id+'">'+l+' <span id="'+id+'o"></span></label><input id="'+id+'" type="range" min="'+a+'" max="'+b+'" value="'+v+'" step="'+(s||1)+'" data-u="'+(u||'')+'"></div>'}
+function upd(i){var e=$(i);$(i+'o').textContent=(e.dataset.u==='K'?'$':'')+e.value+(e.dataset.u||'').replace('K','K')}
+function ac(k,t,tl,q,pl,body){return '<article class="card pj rv"><div class="pjh"><div><div class="k">'+k+'</div><h3>'+ico(t)+t+'</h3></div>'+tg(tl)+'</div><div class="two"><div><p><b>Idea.</b> '+q[0]+'</p><p><b>Questions it answers.</b></p><ol>'+q[1].map(function(x){return '<li>'+x+'</li>'}).join('')+'</ol><p><b>Plan.</b> '+pl+'</p></div><div class="vz">'+body+'</div></div>'+dt(t)+'</article>'}
+var RG={North:[120,125,130,140,150,165,170,160,150,145,160,185],South:[90,92,95,100,105,110,112,108,104,102,115,130],East:[110,118,121,130,138,150,156,148,140,136,150,172],West:[80,84,88,94,98,104,108,102,98,96,106,120]},MG={North:.22,South:.18,East:.25,West:.2},RN=['All','North','South','East','West'],rsel='All';
+RG.All=RG.North.map(function(_,i){return RG.North[i]+RG.South[i]+RG.East[i]+RG.West[i]});
+var BU=[['Marketing',50,57],['Software',30,29],['Payroll',200,204],['Travel',20,31],['Equipment',40,37],['Events',15,19]];
+$('bi-g').innerHTML=
+ac('Power BI · Visualization','Executive Sales Dashboard',['Power BI','DAX','SQL','Excel'],['A one-page dashboard where a manager sees revenue, profit, margin and orders by region and month.',['Which region earns the most profit?','When does demand peak?','Where is margin weakest?']],'Clean the sales data in SQL, model it in Power BI, write DAX measures for revenue, margin and year over year growth, then add region slicers.','<div class="seg" id="rgs" style="flex-wrap:wrap"></div><div class="met" id="ka"></div><div id="ca"></div><p class="note">Revenue by month in $K. Black bar = peak month.</p>')+
+ac('Forecasting','Sales Forecast with Confidence Range',['Python','pandas','Power BI','Excel'],['Use past monthly sales to project the next months and show how uncertain the projection is.',['Where is revenue heading?','How wide is the uncertainty?','Do we need more stock or staff?']],'Start with a linear trend in Python, compare it with moving averages and seasonal models, then publish the forecast and range in Power BI.',sld('fh','Months ahead',1,6,3,1,' mo')+'<div id="cb"></div><p class="note" id="ib"></p>')+
+ac('Finance · Budgeting','Budget vs Actual Variance Tracker',['Excel','Power BI','SQL'],['Compare what each department planned to spend with what it actually spent, and flag the big overruns.',['Which category is over budget?','Is total spending on track?','How strict should alerts be?']],'Load budgets and actuals into SQL, calculate variance in Power BI, and add an alert rule that staff can tune.',sld('bt','Flag when over budget by',0,20,5,1,'%')+'<div id="cc"></div><p class="note" id="cn"></p>')+
+ac('Accounting','Income Statement Simulator',['Excel','Power BI','Accounting'],['A profit and loss statement where you change growth, cost of goods and expenses and watch profit react.',['How much does 1 point of cost change profit?','What growth do we need to break even?','Where is margin lost?']],'Build the statement in Excel with live formulas, then recreate it as a Power BI report with scenario parameters.',sld('pg','Revenue growth',-20,30,8,1,'%')+sld('pc','Cost of goods (% of revenue)',40,70,55,1,'%')+sld('po','Operating expenses',100,400,250,10,'K')+'<div id="pl"></div>')+
+ac('Finance · Financing','Financing Decision Calculator',['Excel','Python','Finance'],['Decide whether borrowing to fund a project makes sense by comparing loan interest with the expected return.',['What is the monthly payment?','How much interest will we pay?','Does the return cover the cost?']],'Model the loan payment and the investment return in Excel, then add a sensitivity table for rate and return.',sld('fa','Amount financed',10,500,150,10,'K')+sld('fr','Interest rate',2,15,7,.5,'%')+sld('fy','Term',1,10,5,1,' yrs')+sld('fx','Expected return per year',0,25,12,1,'%')+'<div class="met" id="fo"></div><p class="note" id="fnn"></p>');
+function dash(){var v=RG[rsel],t=v.reduce(add),pr=rsel==='All'?['North','South','East','West'].reduce(function(s,k){return s+RG[k].reduce(add)*MG[k]},0):t*MG[rsel],mx=Math.max.apply(null,v);
+$('ka').innerHTML=[['$'+t.toLocaleString()+'K','Revenue'],['$'+Math.round(pr)+'K','Profit'],[(pr/t*100).toFixed(1)+'%','Margin'],[Math.round(t*1000/85).toLocaleString(),'Orders']].map(function(k){return '<div><strong>'+k[0]+'</strong>'+k[1]+'</div>'}).join('');
+var s='';v.forEach(function(x,i){var h=x/mx*120,px=14+i*29;s+='<rect x="'+px+'" y="'+(140-h)+'" width="22" height="'+h+'" rx="3" style="fill:var('+(x===mx?'--acc':'--line')+')"/><text x="'+(px+11)+'" y="156" text-anchor="middle">'+M[i].charAt(0)+'</text>'});$('ca').innerHTML=svg(s,'Monthly revenue bars, sample data');
+document.querySelectorAll('#rgs button').forEach(function(b){b.setAttribute('aria-pressed',b.dataset.r===rsel)})}
+$('rgs').innerHTML=RN.map(function(r){return '<button data-r="'+r+'" aria-pressed="false">'+r+'</button>'}).join('');
+document.querySelectorAll('#rgs button').forEach(function(b){b.onclick=function(){rsel=b.dataset.r;dash()}});
+function fcast(){var y=RG.All,n=12,h=+$('fh').value,mx=(n-1)/2,my=y.reduce(add)/n,sxy=0,sxx=0;y.forEach(function(v,i){sxy+=(i-mx)*(v-my);sxx+=(i-mx)*(i-mx)});var b=sxy/sxx,a=my-b*mx,sd=Math.sqrt(y.reduce(function(s,v,i){var r=v-(a+b*i);return s+r*r},0)/(n-2)),f=[];for(var i=0;i<h;i++)f.push(a+b*(n+i));
+var lo=Math.min.apply(null,y)*.85,hi=Math.max.apply(null,f.map(function(v){return v+2*sd}).concat(y))*1.05,X=function(i){return 20+i*(330/(n+h-1))},Y=function(v){return 150-(v-lo)/(hi-lo)*130};
+var up=[X(n-1)+','+Y(y[n-1])],dn=[X(n-1)+','+Y(y[n-1])],fl=[X(n-1)+','+Y(y[n-1])];f.forEach(function(v,i){up.push(X(n+i)+','+Y(v+2*sd));dn.unshift(X(n+i)+','+Y(v-2*sd));fl.push(X(n+i)+','+Y(v))});
+var s='<polygon points="'+up.concat(dn).join(' ')+'" style="fill:var(--line)" opacity=".7"/><polyline fill="none" stroke-width="2.5" style="stroke:var(--ink)" points="'+y.map(function(v,i){return X(i)+','+Y(v)}).join(' ')+'"/><polyline fill="none" stroke-width="2.5" stroke-dasharray="6 5" style="stroke:var(--ink)" points="'+fl.join(' ')+'"/><text x="20" y="166">Actual (solid), forecast (dashed), range (grey)</text>';
+$('cb').innerHTML=svg(s,'Sales forecast chart, sample data');$('ib').textContent='Projected month '+(n+h)+': about $'+Math.round(f[h-1])+'K. The trend adds roughly $'+b.toFixed(1)+'K per month, and the grey band shows about two standard errors.'}
+function bgt(){var t=+$('bt').value,o=0,A=0,B=0;$('cc').innerHTML=hb(BU.map(function(r){var v=(r[2]-r[1])/r[1]*100;A+=r[2];B+=r[1];if(v>t)o++;return [r[0],r[2]/r[1]*100,(v>0?'+':'')+v.toFixed(0)+'%',v>t?'':'o',160]}));$('cc').querySelectorAll('.hb i').forEach(function(i){i.style.width=i.dataset.w+'%'});$('cn').textContent='Spent $'+A+'K against a $'+B+'K budget ('+((A-B)/B*100).toFixed(1)+'%). '+o+' of 6 categories flagged. Black bars are over the alert line, and a full bar would be 160% of budget.'}
+function pnl(){var g=+$('pg').value,c=+$('pc').value,o=+$('po').value,r=1000*(1+g/100),cg=r*c/100,gp=r-cg,oi=gp-o,f=function(v){return (v<0?'-$':'$')+Math.abs(Math.round(v)).toLocaleString()+'K'},row=function(a,b,s){return '<tr style="'+(s?'font-weight:700;':'')+'border-bottom:1px solid var(--line)"><td style="padding:6px 0">'+a+'</td><td style="text-align:right">'+b+'</td></tr>'};
+$('pl').innerHTML='<table style="width:100%;border-collapse:collapse;font:14px Arial,sans-serif;color:var(--ink)">'+row('Revenue',f(r),1)+row('Cost of goods sold',f(-cg))+row('Gross profit',f(gp),1)+row('Operating expenses',f(-o))+row('Operating income',f(oi),1)+row('Operating margin',(oi/r*100).toFixed(1)+'%')+'</table><p class="note">Base revenue is $1,000K. '+(oi<0?'At these inputs the business loses money.':'Each extra point of cost of goods removes about $'+Math.round(r/100)+'K of profit.')+'</p>'}
+function fin(){var P=+$('fa').value*1000,r=+$('fr').value/1200,n=+$('fy').value*12,x=+$('fx').value/100,y=+$('fy').value,pay=P*r/(1-Math.pow(1+r,-n)),it=pay*n-P,gain=P*(Math.pow(1+x,y)-1),net=gain-it,m=function(v){return (v<0?'-$':'$')+Math.abs(Math.round(v)).toLocaleString()};
+$('fo').innerHTML=[[m(pay),'monthly payment'],[m(it),'total interest'],[m(gain),'expected return'],[m(net),'net gain']].map(function(k){return '<div><strong>'+k[0]+'</strong>'+k[1]+'</div>'}).join('');$('fnn').textContent=net>=0?'The expected return covers the interest with '+m(net)+' to spare. Simplified: ignores taxes and risk.':'The interest costs more than the expected return, so financing does not pay off at these inputs. Simplified: ignores taxes and risk.'}
+[['fh',fcast],['bt',bgt],['pg',pnl],['pc',pnl],['po',pnl],['fa',fin],['fr',fin],['fy',fin],['fx',fin]].forEach(function(p){$(p[0]).oninput=function(){upd(p[0]);p[1]()};upd(p[0])});
+dash();fcast();bgt();pnl();fin();
+function hbw(id,r){$(id).innerHTML=hb(r);$(id).querySelectorAll('.hb i').forEach(function(i){i.style.width=i.dataset.w+'%'})}
+function chips(id,a){$(id).innerHTML=a.map(function(k){return '<div><strong>'+k[0]+'</strong>'+k[1]+'</div>'}).join('')}
+var SH=[['CFO',85,90],['Dept. chair',75,70],['Auditors',30,80],['IT team',70,35],['Students',85,20],['Vendors',25,25]],ssel=0,QS={a:['Manage closely','Weekly one-page update and a decision meeting.'],b:['Keep satisfied','Short monthly summary with no surprises.'],c:['Keep informed','Regular updates and an open channel for questions.'],d:['Monitor','Quarterly check-in.']};
+var RB={Executive:['Revenue grew 8% and margin held at 21%.',[['+8%','revenue'],['21%','margin']],'Approve the midweek offer pilot.'],Finance:['Two categories ran over budget: travel and marketing.',[['2','over budget'],['+$25K','net overspend']],'Review travel approvals before next quarter.'],Operations:['Automated reporting freed about 4 hours every week.',[['-40%','reporting time'],['4 hrs','saved weekly']],'Move the remaining manual reports into the pipeline.']},rbs='Executive',AG=[['0-30 days',420],['31-60 days',180],['61-90 days',90],['90+ days',60]];
+$('bi-g').insertAdjacentHTML('beforeend',
+ac('Stakeholders · Analysis','Stakeholder Influence Map',['Stakeholder analysis','Communication','Excel'],['Plot everyone affected by a project by their power and their interest, then choose how to engage each group.',['Who must be managed closely?','Who only needs a short update?','What message fits each group?']],'Interview the team, score each stakeholder on power and interest, and turn the grid into a communication plan with owners and dates.','<div id="smap"></div><p class="note" id="sinfo"></p>')+
+ac('Stakeholders · Reporting','Audience-Based Report Builder',['Power BI','Storytelling','Excel'],['The same numbers need a different story for each audience. Pick an audience and the headline, KPIs and ask change.',['What does an executive need to decide?','What does finance need to review?','What should operations do next?']],'Write one fact base, then build a one-page view per audience in Power BI with only the metrics that audience acts on.','<div class="seg" id="rbs"></div><div id="rbo"></div><p class="note">Same data, three messages. The skill is choosing what each audience needs to decide.</p>')+
+ac('Business analytics · Pricing','Break-Even and Pricing Analysis',['Excel','Python','Power BI'],['Find how many units must sell to cover fixed costs, and see how price and cost move the answer.',['How many units do we need to sell?','What happens if we raise the price?','How safe is our margin?']],'Model contribution margin in Excel, add a price sensitivity table, and show it in Power BI so managers can test prices live.',sld('bp','Price per unit ($)',20,200,60,1,'')+sld('bv','Variable cost per unit ($)',5,150,25,1,'')+sld('bf','Fixed costs',5,200,50,5,'K')+'<div id="bec"></div><div class="met" id="bek"></div><p class="note" id="ben"></p>')+
+ac('Accounting · Receivables','Accounts Receivable Aging Report',['Excel','SQL','Power BI'],['Group unpaid invoices by how late they are, and see how much cash faster collection would free up.',['How much money is overdue?','How much is at risk of never being paid?','What is faster collection worth?']],'Pull open invoices from the ledger with SQL, bucket them by age, and track collection speed monthly in Power BI.',sld('ap','Overdue invoices collected faster',0,50,0,5,'%')+'<div id="arc"></div><div class="met" id="ark"></div>')+
+ac('Finance · Cash flow','Cash Runway Planner',['Excel','Python','Finance'],['Project the cash balance month by month to see how long money lasts under different growth and cost choices.',['How many months of cash do we have?','What if revenue grows faster?','How much must we cut to survive?']],'Build a 36 month cash model with scenarios, then share a simple runway view with the leadership team.',sld('cx1','Starting cash',50,1000,400,10,'K')+sld('cx2','Monthly costs',20,150,60,5,'K')+sld('cx3','Revenue growth per month',0,15,3,1,'%')+'<div id="cxc"></div><p class="note" id="cxn"></p>')+
+ac('Finance · Investment','Cost-Benefit and NPV Case',['Excel','Finance','Stakeholders'],['Decide whether a project is worth funding by comparing its cost with the value of its future benefits.',['How long until it pays for itself?','What is it worth in today’s money?','Is it a go or a no go?']],'Estimate benefits with stakeholders, calculate payback, ROI and NPV in Excel, and present the case as a one-page recommendation.',sld('nv1','Investment',20,500,120,10,'K')+sld('nv2','Annual benefit',10,200,45,5,'K')+sld('nv3','Years',1,10,5,1,' yrs')+sld('nv4','Discount rate',0,20,8,1,'%')+'<div id="nvc"></div><div class="met" id="nvk"></div><p class="note" id="nvn"></p>'));
+function smap(){var s='<line x1="195" x2="195" y1="8" y2="150" style="stroke:var(--line)"/><line x1="40" x2="350" y1="79" y2="79" style="stroke:var(--line)"/><text x="46" y="20">Keep satisfied</text><text x="346" y="20" text-anchor="end">Manage closely</text><text x="46" y="146">Monitor</text><text x="346" y="146" text-anchor="end">Keep informed</text><text x="195" y="166" text-anchor="middle">Interest in the project</text>';
+SH.forEach(function(h,i){var x=40+h[1]*3.1,y=150-h[2]*1.3;s+='<circle class="bar" tabindex="0" role="button" aria-label="'+h[0]+'" data-i="'+i+'" cx="'+x+'" cy="'+y+'" r="8" stroke-width="2" style="stroke:var(--ink);fill:var('+(i===ssel?'--ink':'--card')+')"/><text x="'+x+'" y="'+(y-12)+'" text-anchor="middle" style="fill:var(--ink)">'+h[0]+'</text>'});
+$('smap').innerHTML=svg(s,'Stakeholder power and interest grid');var h=SH[ssel],q=h[2]>=50?(h[1]>=50?'a':'b'):(h[1]>=50?'c':'d');$('sinfo').textContent=h[0]+': '+QS[q][0]+'. '+QS[q][1]+' Click any dot to see its plan.';
+$('smap').querySelectorAll('circle').forEach(function(c){c.onclick=function(){ssel=+c.dataset.i;smap()};c.onkeydown=function(e){if(e.key==='Enter'){ssel=+c.dataset.i;smap()}}})}
+function rbuild(){var d=RB[rbs];$('rbo').innerHTML='<h4 style="font-size:17px">'+d[0]+'</h4><div class="met">'+d[1].map(function(k){return '<div><strong>'+k[0]+'</strong>'+k[1]+'</div>'}).join('')+'</div><p style="margin-top:12px"><b>Ask.</b> '+d[2]+'</p>';document.querySelectorAll('#rbs button').forEach(function(b){b.setAttribute('aria-pressed',b.dataset.r===rbs)})}
+$('rbs').innerHTML=Object.keys(RB).map(function(r){return '<button data-r="'+r+'" aria-pressed="false">'+r+'</button>'}).join('');document.querySelectorAll('#rbs button').forEach(function(b){b.onclick=function(){rbs=b.dataset.r;rbuild()}});
+function bev(){var p=+$('bp').value,v=+$('bv').value,f=+$('bf').value*1000,cm=p-v;if(cm<=0){$('bec').innerHTML='';chips('bek',[['n/a','price must beat cost']]);$('ben').textContent='Raise the price or cut the variable cost to make a profit.';return}
+var be=f/cm,mx=be*2,pm=cm*mx-f,Y=function(u){return 150-(u+f)/(pm+f)*130},X=function(u){return 30+u/mx*320};
+$('bec').innerHTML=svg('<line x1="30" x2="350" y1="'+Y(0)+'" y2="'+Y(0)+'" style="stroke:var(--mute)"/><line x1="'+X(be)+'" x2="'+X(be)+'" y1="14" y2="150" stroke-dasharray="4 4" style="stroke:var(--ink)"/><polyline fill="none" stroke-width="3" style="stroke:var(--ink)" points="'+X(0)+','+Y(-f)+' '+X(mx)+','+Y(pm)+'"/><text x="'+(X(be)+5)+'" y="26">Break-even '+Math.round(be).toLocaleString()+' units</text><text x="30" y="166">0 units</text><text x="350" y="166" text-anchor="end">'+Math.round(mx).toLocaleString()+' units (profit line)</text>','Break-even chart');
+chips('bek',[[Math.round(be).toLocaleString(),'units to break even'],['$'+cm,'contribution per unit'],[(cm/p*100).toFixed(0)+'%','contribution margin'],['$'+Math.round(be*p/1000)+'K','break-even revenue']]);$('ben').textContent='Above the dashed line you make a profit. Each extra $1 of price adds $1 of contribution on every unit.'}
+function arf(){var p=+$('ap').value/100,od=AG.slice(1).reduce(function(s,r){return s+r[1]},0),mv=od*p;hbw('arc',AG.map(function(r,i){var v=i===0?r[1]+mv:r[1]*(1-p);return [r[0],v,'$'+Math.round(v)+'K',i===3?'':'o',500]}));chips('ark',[['$750K','total receivables'],['$'+Math.round(od-mv)+'K','overdue'],['$'+Math.round(mv)+'K','collected sooner'],[(AG[3][1]*(1-p)/750*100).toFixed(0)+'%','at risk (90+ days)']])}
+function cash(){var c0=+$('cx1').value,co=+$('cx2').value,g=+$('cx3').value/100,b=c0,pts=[c0],run=-1;for(var t=1;t<=36;t++){b+=25*Math.pow(1+g,t)-co;pts.push(b);if(b<0&&run<0)run=t}
+var lo=Math.min.apply(null,pts.concat([0])),hi=Math.max.apply(null,pts.concat([1])),Y=function(v){return 150-(v-lo)/(hi-lo)*130},X=function(i){return 30+i*320/36};
+$('cxc').innerHTML=svg('<line x1="30" x2="350" y1="'+Y(0)+'" y2="'+Y(0)+'" style="stroke:var(--mute)"/><polyline fill="none" stroke-width="3" style="stroke:var(--ink)" points="'+pts.map(function(v,i){return X(i)+','+Y(v)}).join(' ')+'"/><text x="30" y="166">Month 0</text><text x="350" y="166" text-anchor="end">Month 36 (cash balance)</text>','Cash balance projection');
+$('cxn').textContent=(run<0?'Cash stays positive for all 36 months.':'Cash runs out in month '+run+'. Raise revenue growth or cut monthly costs to extend the runway.')+' Revenue starts at $25K a month.'}
+function npv(){var I=+$('nv1').value,B=+$('nv2').value,y=+$('nv3').value,r=+$('nv4').value/100,c=-I,pts=[-I];for(var t=1;t<=y;t++){c+=B/Math.pow(1+r,t);pts.push(c)}
+var lo=Math.min.apply(null,pts),hi=Math.max.apply(null,pts.concat([0])),Y=function(v){return 140-(v-lo)/(hi-lo)*120},w=300/pts.length,s='<line x1="30" x2="350" y1="'+Y(0)+'" y2="'+Y(0)+'" style="stroke:var(--mute)"/>';
+pts.forEach(function(v,i){var x=36+i*w,h=Math.abs(Y(v)-Y(0));s+='<rect x="'+x+'" y="'+(v>=0?Y(v):Y(0))+'" width="'+(w-6)+'" height="'+Math.max(h,1)+'" rx="2" style="fill:var('+(v>=0?'--acc':'--line')+')"/><text x="'+(x+(w-6)/2)+'" y="160" text-anchor="middle">'+i+'</text>'});
+$('nvc').innerHTML=svg(s,'Cumulative discounted cash by year');chips('nvk',[[(I/B).toFixed(1)+' yrs','simple payback'],['$'+Math.round(c)+'K','NPV'],[((B*y-I)/I*100).toFixed(0)+'%','simple ROI'],[c>0?'Go':'No go','verdict']]);$('nvn').textContent='Cumulative discounted cash by year. Bars turn black once the project has paid for itself.'}
+[['bp',bev],['bv',bev],['bf',bev],['ap',arf],['cx1',cash],['cx2',cash],['cx3',cash],['nv1',npv],['nv2',npv],['nv3',npv],['nv4',npv]].forEach(function(p){$(p[0]).oninput=function(){upd(p[0]);p[1]()};upd(p[0])});
+smap();rbuild();bev();arf();cash();npv();
+/* leadership */
+var L=[['UW-Superior','Sep 2025 - May 2026','President, Math &amp; Computer Science Club','Led workshops, hackathons and guest speaker sessions, organized the department’s first hackathon, and managed club activities and budgeting.',['Leadership','Hackathons','Budgeting']],
+['Educational Success Center','Sep 2025 - May 2026','Student Ambassador Lead &amp; Tutor Cohort Leader','Led student ambassadors and 65+ tutored students, trained peer tutors, and supported outreach, mentoring and recruitment.',['Mentorship','Training','Report automation']],
+['UW-Superior Housing','Sep 2024 - May 2026','Resident Assistant','Supported residents, enforced community guidelines and planned engagement events.',['Communication','Community building']],
+['UW-Superior','Jan 2023 - May 2026','Outreach','Coordinated events, managed resources and delivered customer service across teams.',['Public speaking','Event planning']],
+['Educational Success Center','Sep 2023 - Aug 2025','Student Administrative Assistant','Provided administrative and student support, including event coordination and daily office operations.',['Operations','Coordination']],
+['UW-Superior','Feb 2023 - Sep 2023','Student Involvement Assistant','Coordinated campus-wide events and streamlined registration, reducing wait times and raising turnout.',['Event operations','Process improvement']],
+['UW-Superior','Nov 2022 - Jan 2023','Administrative Assistant','Worked with campus and district officials to secure funding for the Math and CS departments and sourced resources at the best prices.',['Budget management','Negotiation']]];
+$('lead-j').innerHTML=L.map(function(j){return '<div class="job rv"><div><div class="co">'+j[0]+'</div><div class="dt">'+j[1]+'</div></div><div><h3>'+j[2]+'</h3><p>'+j[3]+'</p>'+tg(j[4])+'</div></div>'}).join('');
+/* skills */
+$('lang').innerHTML=hb([['Python',95,'Advanced','',100],['SQL',85,'Advanced','',100],['JavaScript',80,'Proficient','',100],['HTML',80,'Proficient','',100],['Java',75,'Proficient','',100],['C++',60,'Working','o',100],['C#',55,'Working','o',100],['Dart (Flutter)',55,'Working','o',100],['CUDA / Triton',55,'Working','o',100]]);
+var SK={'Web and APIs':['React','Node.js','FastAPI','Flask','REST APIs','GraphQL','Chart.js'],'Data and ML':['pandas','NumPy','scikit-learn','PyTorch','Qiskit','LangChain','Power BI'],'Databases':['PostgreSQL','SQLite','Redis','Supabase','Firebase','SQLAlchemy'],'Cloud and DevOps':['AWS','Azure','GCP','Docker','GitHub Actions','CI/CD','Git'],'Testing and automation':['pytest','JUnit','Selenium','Report automation'],'Mobile and AI tools':['Flutter','Claude Code','GitHub Copilot','Prompt engineering'],'Analytics':['KPI reporting','Data cleaning','Data integration','Dashboards','Trend analysis','Excel'],'People skills':['Leadership','Mentoring','Public speaking','Stakeholder presentations','Budgeting','Team leadership','Tutor training'],'Security and auth':['JWT','OAuth','Cybersecurity fundamentals','Network+ prep','Threat landscape'],'Methods':['Agile / Scrum','Unit testing','Integration testing','CI/CD pipelines','Documentation'],'GPU and performance':['CUDA','Triton','LLVM MLIR','PyTorch','Kernel profiling','Benchmarking'],'Research and reporting':['Data cleaning','Data integration','Visualization','Policy research','Presenting findings'],'Operations and support':['IT help desk','Troubleshooting','Technical support','Process improvement','Event operations','Administrative support'],'Sales and clients':['Sales development','Client relations','Data-informed outreach','Communication']};
+$('skg').innerHTML=Object.keys(SK).map(function(k){return '<div class="card"><div class="k">'+k+'</div>'+tg(SK[k])+'</div>'}).join('');
+/* project deep dives */
+function svg(h,l){return '<svg class="ch" viewBox="0 0 360 170" role="img" aria-label="'+l+'">'+h+'</svg>'}
+function ln(ss,mn,mx){var h='';[0,.5,1].forEach(function(g){var y=150-g*130;h+='<line x1="30" x2="350" y1="'+y+'" y2="'+y+'" stroke="var(--line)"/><text x="26" y="'+(y+4)+'" text-anchor="end">'+Math.round(mn+g*(mx-mn))+'</text>'});ss.forEach(function(s){h+='<polyline fill="none" stroke-width="2.5" '+(s.d?'stroke-dasharray="6 5" ':'')+'style="stroke:var('+s.c+')" points="'+s.v.map(function(y,i){return (36+i*(310/(s.v.length-1)))+','+(150-(y-mn)/(mx-mn)*130)}).join(' ')+'"/>'});return svg(h,'Line chart, sample data')}
+var a1=[62,64,63,67,70,69,73,76,75,79,82,84],p1=[61,63,65,66,69,71,72,75,77,78,81,85],hrs=[10,10,10,9.5,10,10,6.5,6,6,6.2,6,6];
+var hr=[2,1,1,3,5,6,7,8,9,14,22,27],sb='';hr.forEach(function(v,i){var h=v*4.6,x=36+i*26;sb+='<rect x="'+x+'" y="'+(150-h)+'" width="20" height="'+h+'" rx="3" style="fill:var('+(v>12?'--acc':'--line')+')"/><text x="'+(x+10)+'" y="166" text-anchor="middle">'+(i*2)+'</text>'});
+var dn=[[38,'--acc','Equipment'],[24,'--hot','Software'],[22,'--line','Student wages'],[10,'--mute','Events'],[6,'--card','Other']],dg='',of=0;dn.forEach(function(d,i){var L=d[0]*3.14;dg+='<circle cx="80" cy="85" r="50" fill="none" style="stroke:var('+d[1]+')" stroke-width="26" stroke-dasharray="'+L+' '+(314-L)+'" stroke-dashoffset="'+(-of*3.14)+'" transform="rotate(-90 80 85)"/><rect x="185" y="'+(40+i*24)+'" width="12" height="12" rx="2" style="fill:var('+d[1]+')"/><text x="204" y="'+(50+i*24)+'">'+d[2]+' '+d[0]+'%</text>';of+=d[0]});
+var hm='',dy=['Mon','Tue','Wed','Thu','Fri','Sat','Sun'],bs=[60,58,62,68,82,93,86];dy.forEach(function(d,r){hm+='<text x="34" y="'+(36+r*17)+'" text-anchor="end">'+d+'</text>';M.slice(0,6).forEach(function(m,c){var v=Math.min(98,bs[r]+c*3);hm+='<rect x="'+(40+c*52)+'" y="'+(24+r*17)+'" width="48" height="14" rx="3" style="fill:var(--acc)" opacity="'+((v-50)/50).toFixed(2)+'"/>'});});M.slice(0,6).forEach(function(m,c){hm+='<text x="'+(64+c*52)+'" y="14" text-anchor="middle">'+m+'</text>'});
+function ch(a){return '<div class="met">'+a.map(function(m){return '<div><strong>'+m[0]+'</strong>'+m[1]+'</div>'}).join('')+'</div>'}
+var PJ=[
+['Capstone · Python, Selenium, REST API','Facilitating Student Course Scheduling',['Python','Selenium','Flask'],'Tuition and course charges had to be checked against expected billing by hand, so errors slipped through.',['Scraped tuition records with Selenium on a schedule','Validated and cleaned each batch','Served results through a REST API','Flagged any batch more than 5% away from expected billing'],'Automated checks beat manual review, but the flag threshold needs tuning so staff trust the alerts.',[['5%','flag line'],['REST','API output'],['Auto','daily checks']],'Records left at each step (sample)',hb([['Scraped',1000,'1,000','',1000],['Validated',940,'940','',1000],['Compared',920,'920','',1000],['Flagged',18,'18','o',1000],['Confirmed',11,'11','o',1000]])],
+['Mobile · Safety analytics','Campus Safety Alert App',['Python','Flutter','REST API'],'Students had no fast way to report incidents or get location-aware alerts.',['Built incident reporting with location and time','Sent push notifications by area','Grouped reports by time of day to find patterns','Used the pattern to time alerts and focus patrols'],'Timing data turned a reporting app into a planning tool: most reports clustered late evening.',[['Live','push alerts'],['GPS','location aware'],['24h','pattern view']],'Reports by 2-hour block, hour of day (sample)',svg(sb,'Incident reports by time of day, sample')+'<div class="lgd"><span>Black = peak hours</span></div>'],
+['Python · AI forecasting','Eco Sense AI',['Python','ML','pandas'],'Raw environmental readings were too noisy to show whether sustainability was improving.',['Ingested and cleaned environmental data','Built features for seasonality and trend','Trained a predictive model','Compared forecast with actuals each month'],'A simple model that stays close to actuals beats a complex one nobody can explain.',[['2 pts','max forecast gap'],['12','months compared'],['ML','predictive model']],'Actual vs predicted sustainability index (sample)',ln([{v:a1,c:'--ink'},{v:p1,c:'--acc',d:1}],50,90)+'<div class="lgd"><span><s style="background:var(--ink)"></s>Actual</span><span><s style="background:var(--acc)"></s>Predicted</span></div>'],
+['Systems · Admin analytics','Department Resource & Budget Tool',['Python','SQL','Automation'],'Spending lived in scattered spreadsheets, so nobody could see where department money went.',['Designed a database of purchases by category','Built entry and approval screens','Automated monthly budget reports','Added category totals for planning'],'One shared source of truth saves more time than any single report.',[['1','shared source'],['SQL','database'],['Auto','budget reports']],'Share of budget by category (sample)',svg(dg,'Budget donut chart, sample')],
+['Sheraton · Data pipeline','Hotel Reporting Automation',['Python','SQL','Dashboards'],'Managers waited days for occupancy and guest reports that staff rebuilt by hand each week.',['Mapped every manual reporting step','Wrote Python scripts to collect and clean data','Stored it in SQL tables','Fed live occupancy and guest satisfaction dashboards'],'Fixing the data entry step removed both the delay and the recurring errors.',[['40%','less manual time'],['0','repeat entry errors'],['Live','dashboards']],'Weekly reporting hours (sample shape, real 40% cut)','<div class="flow"><span>Hotel systems</span><i>→</i><span>Python clean</span><i>→</i><span>SQL</span><i>→</i><span>Dashboard</span></div>'+ln([{v:hrs,c:'--hot'}],0,12)],
+['Sheraton · Demand analysis','Hotel Demand Patterns',['SQL','Excel','Visualization'],'Rooms were priced the same all week although some nights filled and others stayed empty.',['Grouped occupancy by weekday and month','Compared it with guest satisfaction','Built a heatmap managers could read at a glance','Suggested targeted midweek offers'],'A heatmap communicates a pricing story faster than a table of numbers.',[['Fri-Sun','peak nights'],['Mon-Wed','offer window'],['6 mo','trend view']],'Occupancy by weekday and month, darker is higher (sample)',svg(hm,'Occupancy heatmap, sample')],
+['GAO Tek · Performance analytics','LLM Kernel Performance',['CUDA','Triton','PyTorch'],'Large language model inference was slower than the hardware allowed.',['Profiled kernels to find bottlenecks','Wrote custom CUDA and Triton kernels','Benchmarked each change against a baseline','Built tools to track kernel performance'],'Measure first. Benchmarks showed where the time really went.',[['17%','faster inference'],['CUDA','+ Triton'],['Tools','for tracking']],'Inference speed, indexed to 100 (real result)',hb([['Before',100,'100','o',120],['After',117,'117','',120]])]];
+$('pj').innerHTML=PJ.map(function(p){return '<article class="card pj rv"><div class="pjh"><div><div class="k">'+p[0]+'</div><h3>'+p[1]+'</h3></div>'+tg(p[2])+'</div><div class="two"><div><p><b>Problem.</b> '+p[3]+'</p><p><b>Approach.</b></p><ol>'+p[4].map(function(s){return '<li>'+s+'</li>'}).join('')+'</ol><p><b>Takeaway.</b> '+p[5]+'</p>'+ch(p[6])+'</div><div class="vz"><h4>'+p[7]+'</h4>'+p[8]+'</div></div></article>'}).join('');
+/* reveal */
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');e.target.querySelectorAll('.hb i').forEach(function(i){i.style.width=i.dataset.w+'%'});io.unobserve(e.target)}})},{threshold:.15});
+document.querySelectorAll('.rv').forEach(function(r){io.observe(r)});
+</script>
+</body>
+</html>
